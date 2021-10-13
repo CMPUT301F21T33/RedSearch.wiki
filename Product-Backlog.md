@@ -1,4 +1,4 @@
-## # Habits
+### Habits
 Size: 9 Points, Risk Level: Medium
 This Risk level is determined by the fact there are nine points to complete which is a lot of work, however, the work is minimally difficult and essential for a functioning app
 
@@ -68,7 +68,7 @@ US 02.06.01
 As a doer, I want to delete a habit event of mine.
 * When a habit event is clicked on there will be an option to view/edit the habit and to delete the habit
 
-Profile
+### Profile
 Size: 1 Point, Risk Level: Low
 This risk is low, as there is only one point and it will be minimal coding to create this
 
@@ -76,7 +76,7 @@ US 03.01.01
 As a doer, I want to be uniquely identifiable in the system.
 * The first time the user uses the app, they will be prompted to either log in with an existing id or to create a new one, this id will be saved in firestore along with the details of their habits and habit events
 
-Habit Following and Sharing
+### Habit Following and Sharing
 Size: 3 Points, Risk Level: High
 This is a high risk, as this code will be more complex to create as well as not necessary to all users for functionality and enjoyment of the app
 
@@ -90,7 +90,7 @@ As a doer, I want to grant or deny another doer permission to follow all my habi
 US 04.03.01
 As a doer, I want to view the habits and visual indicators of the other doers I am granted to follow.
 
-Geolocation and Maps
+### Geolocation and Maps
 Size: 1 Points, Risk Level: Medium
 
 US 05.01.01
