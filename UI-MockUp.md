@@ -12,6 +12,6 @@ From here the user will either be brought to the home profile page or the sign u
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/home.png)
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/Sign_up.png) 
 
-The user can add habits from the home screen:
+The user can add habits from the home screen:  
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/add_habit.png)
 
