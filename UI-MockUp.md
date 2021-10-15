@@ -9,14 +9,22 @@ For the start screen of the app the user will be prompted to login or sign up wh
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/login.png)
 Figure 1
 
-If the user enters a valid username and password they will be taken to the home page (Figure 2).
+If the user enters a valid username and password and clicks sign in they will be taken to the home page (Figure 2).
+
+If the user does not have an account they can click sign up and be taken to the sign up page (Figure 3).
  
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/home.png)
 Figure 2
 
 The home page features a list of all the habits for the current day. A check mark shows whether the habit has been done yet today. Clicking a habit will bring up the add habit event page (Figure 4). 
 
-The calendar icon in the top left will bring up the habit event list page, which shows a list of completed habit events.
+The calendar icon in the top left will bring up the habit event list page, which shows a list of completed habit events (Figure 5).
+
+The profile icon second to the right will bring the user to the profile page (Figure 14).
+
+The friend icon on the right will bring the user to the friends page which shows friend's habits (Figure 11).
+
+Clicking the view all button will take the user to the habits page from which they can add, delete, and edit habits (Figure 8).
 
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/Sign_up.png)
 Figure 3 
