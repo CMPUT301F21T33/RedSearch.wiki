@@ -29,3 +29,6 @@ The user can add habits from the view all habits screen:
 
 The user can view a specific habit from the view all habits screen:  
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/view_habit.png)
+
+The user can hit the friends button from the home screen:  
+![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/friends.png)
