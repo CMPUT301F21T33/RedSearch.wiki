@@ -41,3 +41,6 @@ The user can search for users from the friends screen and add them:
 
 The user can add users from the friends screen who have friend requested them:  
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/follow_requests.png)
+
+The user can view their account details from the home screen:  
+![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/profile.png)
