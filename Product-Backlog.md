@@ -1,3 +1,6 @@
+We plan to have the stories Habits and Habit Events released for the half-way checkpoint. Time permitting we will attempt to release profiles as well.
+
+
 ### Habits
 Size: 9 Point
 This Risk level is determined by the fact there are nine points to complete which is a lot of work, however, the work is minimally difficult and essential for a functioning app
