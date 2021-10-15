@@ -10,43 +10,57 @@ For the start screen of the app the user will be prompted to login or sign up wh
 Figure 1
 
 If the user enters a valid username and password they will be taken to the home page (Figure 2).
-
-From here the user will either be brought to the home profile page or the sign up page shown respectively: 
+ 
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/home.png)
 Figure 2
+
+The home page features a list of all the habits for the current day. A check mark shows whether the habit has been done yet today. Clicking a habit will bring up the add habit event page (Figure 4). 
+
+The calendar icon in the top left will bring up the habit event list page, which shows a list of completed habit events.
 
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/Sign_up.png)
 Figure 3 
 
 When the user performs a habit, they can add the habit event:  
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/add_habit_event.png)
+Figure 4
 
 The user can click on a habit to view their past habit event history:  
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/habit_event_list.png)
+Figure 5
 
 The user can click on a habit event to view the details:  
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/view_habit_event.png)
+Figure 6
 
 The user can click on the geolocation button to see the location the habit event happened at:  
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/geolocation.png)
+Figure 7
 
 The user can click on the view all button to view all their habits and their past history progress for that habit:  
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/my_habits.png)
+Figure 8
 
 The user can add habits from the view all habits screen:  
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/add_habit.png)
+Figure 9
 
 The user can view a specific habit from the view all habits screen:  
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/view_habit.png)
+Figure 10
 
 The user can hit the friends button from the home screen:  
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/friends.png)
+Figure 11
 
 The user can search for users from the friends screen and add them:  
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/Search.png)
+Figure 12
 
 The user can add users from the friends screen who have friend requested them:  
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/follow_requests.png)
+Figure 13
 
 The user can view their account details from the home screen:  
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/profile.png)
+Figure 14
