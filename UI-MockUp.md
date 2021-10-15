@@ -15,3 +15,6 @@ From here the user will either be brought to the home profile page or the sign u
 The user can add habits from the home screen:  
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/add_habit.png)
 
+When the user performs a habit, they can add the habit event:
+![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/add_habit_event.png)
+
