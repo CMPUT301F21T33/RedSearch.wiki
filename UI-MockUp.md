@@ -18,3 +18,8 @@ The user can add habits from the home screen:
 When the user performs a habit, they can add the habit event:  
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/add_habit_event.png)
 
+The user can click on a habit to view their past habit event history:  
+![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/habit_event_list.png)
+
+
+
