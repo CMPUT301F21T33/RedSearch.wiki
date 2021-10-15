@@ -18,6 +18,9 @@ When the user performs a habit, they can add the habit event:
 The user can click on a habit to view their past habit event history:  
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/habit_event_list.png)
 
+The user can click on a habit event to view the details:  
+![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/view_habit_event.png)
+
 The user can click on the view all button to view all their habits and their past history progress for that habit:  
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/my_habits.png)
 
