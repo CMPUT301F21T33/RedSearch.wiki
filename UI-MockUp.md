@@ -41,10 +41,10 @@ Users can enter a comment in the comment box. Clicking the image button will all
 
 Clicking done will take the user back to the home page (Figure 2).
 
-The user can click on a habit to view their past habit event history:  
+The info on any event including a geolocation and comment tool for it possible a picture can be uploaded two  
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/habit_event_list.png)
 Figure 5
-
+Upon clicking the map icon on the screen it will take the user to figure 7 which contains a map view of the location where the user can then select a location or view the current location of the habit
 The user can click on a habit event to view the details:  
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/view_habit_event.png)
 Figure 6
