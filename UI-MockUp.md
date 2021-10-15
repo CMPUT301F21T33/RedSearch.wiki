@@ -44,7 +44,7 @@ Clicking done will take the user back to the home page (Figure 2).
 The info on any event including a geolocation and comment tool for it possible a picture can be uploaded two  
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/habit_event_list.png)
 Figure 5 \
-The user can hit the back button to return to figure 2
+The user can hit the back arrow to return to the home page (Figure 2)
 
 The user can click on a habit event to view the details:  
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/view_habit_event.png)
@@ -83,3 +83,4 @@ The user can view their account details from the home screen:
 Figure 14
 
 Clicking the switch account button will bring the user to the log in page (Figure 1).
+The user can hit the back arrow to return to the home page (Figure 2)
