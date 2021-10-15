@@ -67,8 +67,8 @@ The user can view a specific habit from the view all habits screen:
 Figure 10
 
 The user can hit the friends button from the home screen:  
-![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/friends.png)  
-Figure 11 \
+![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/friends.png)
+Figure 11  
 The user can hit the back arrow to return to the home page (Figure 2)
 The user can hit the add friend button to go to the page where potential friends are listed (Figure 13)
 The user can hit the search button to go to the page to search for other members (Figure 12) 
