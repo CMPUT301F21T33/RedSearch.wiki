@@ -39,10 +39,12 @@ The user can hit the back arrow to return to the home page (Figure 2)
 The user can click on a habit event to view the details:  
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/view_habit_event.png)
 Figure 6  
+User can hit map button to view geolocation(figure 7)  
 
 The user can click on the geolocation button to see the location the habit event happened at:  
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/geolocation.png)
 Figure 7  
+User can hit back arrow to go back to the current habit event  
 
 The user can click on the view all button to view all their habits and their past history progress for that habit:  
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/my_habits.png)
@@ -54,6 +56,7 @@ Press on plus to add a new habit
 The user can add habits from the view all habits screen:  
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/add_habit.png)
 Figure 9  
+User can hit done button to add new habit and return to habit list(figure 8)
 
 The user can view a specific habit from the view all habits screen:  
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/view_habit.png)
