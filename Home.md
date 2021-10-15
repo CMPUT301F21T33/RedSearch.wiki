@@ -4,5 +4,6 @@ Team Members:
 
 Emily Vandermeer: evanderm \
 Justin MacKenzie: jamacken \
-Balreet Grewal: balreet
+Balreet Grewal: balreet \
+Samantha O'Keefe: srokeefe
 
