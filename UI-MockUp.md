@@ -57,6 +57,7 @@ Figure 7
 The user can click on the view all button to view all their habits and their past history progress for that habit:  
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/my_habits.png)
 Figure 8
+Press the back arrow to go back to the home page(figure 2)
 
 The user can add habits from the view all habits screen:  
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/add_habit.png)
