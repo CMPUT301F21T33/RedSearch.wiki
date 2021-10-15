@@ -1,1 +1,5 @@
 # UI MOCKUP
+Using an external tool know as MockUpPlus we have created a visual mock up of what all possible windows for our app. These designs are not final and are simply there to give us a guideline of what the activities of the app should look close to when development is complete.
+
+
+## Storyboard/transitions of MockUp
