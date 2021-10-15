@@ -13,7 +13,7 @@ If the user enters a valid username and password and clicks sign in they will be
 
 If the user does not have an account they can click sign up and be taken to the sign up page (Figure 3).
 
-The user can see their daily habits:
+The user can see their daily habits:  
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/home.png)
 Figure 2
 
@@ -27,9 +27,9 @@ The friend icon on the right will bring the user to the friends page which shows
 
 Clicking the view all button will take the user to the habits page from which they can add, delete, and edit habits (Figure 8).
 
-The user can create a new account:
+The user can create a new account:  
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/Sign_up.png)
-Figure 3 
+Figure 3
 
 The user can enter a username and password which will be saved in the database, clicking done will take them to the home page (Figure 2).
 
@@ -76,10 +76,15 @@ The user can hit the search button to go to the page to search for other members
 The user can search for users from the friends screen and add them:  
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/Search.png)
 Figure 12
+The user can hit the back arrow to return to the friends page(figure 11)
+The user can hit the plus button to send friend request
 
 The user can add users from the friends screen who have friend requested them:  
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/follow_requests.png)
 Figure 13
+The user can hit the back arrow to return to the friends page(figure 11)
+The user can hit the check-mark to accept friend requests
+The user can hit the x-mark to reject friend requests
 
 The user can view their account details from the home screen:  
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/profile.png)
