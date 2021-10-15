@@ -3,5 +3,6 @@ Welcome to the RedSearch wiki!
 Team Members:
 
 Emily Vandermeer: evanderm \
-Justin MacKenzie: jamacken
+Justin MacKenzie: jamacken \
+Balreet Grewal: balreet
 
