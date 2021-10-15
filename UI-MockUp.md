@@ -28,8 +28,8 @@ The user can enter a username and password which will be saved in the database, 
 When the user performs a habit, they can add the habit event:  
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/add_habit_event.png)
 Figure 4  
-Users can enter a comment in the comment box. Clicking the image button will allow the user to browse and select an image which will then be shown in the rectangular space below. Clicking the location button will allow the user to enter a location which will be displayed on a map in the rectangular space below.  
-Clicking done will take the user back to the home page (Figure 2).  
+Users can enter a comment in the comment box. Clicking the image button will allow the user to browse and select an image which will then be shown in the rectangular space below. Clicking the location button will allow the user to enter a location(figure 7) which will be displayed on a map in the rectangular space below.  
+Clicking done will take the user back to the home page (Figure 2).
 
 The info on any event including a geolocation and comment tool for it possible a picture can be uploaded two  
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/habit_event_list.png)
