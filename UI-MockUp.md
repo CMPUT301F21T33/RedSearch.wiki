@@ -6,7 +6,7 @@ Using an external tool know as MockUpPlus we have created a visual mock up of wh
 # Storyboard/transitions of MockUp
 
 For the start screen of the app the user will be prompted to login or sign up which we anticipate to look as follows: 
-![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/login.png) \
+![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/login.png) 
 
 From here the user will either be brought to the home profile page or the sign up page shown respectively: 
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/home.png)
