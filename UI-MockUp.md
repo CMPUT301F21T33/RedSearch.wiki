@@ -68,7 +68,7 @@ Figure 10
 
 The user can hit the friends button from the home screen:  
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/friends.png)
-Figure 11
+Figure 11 \
 The user can hit the back arrow to return to the home page (Figure 2)
 
 The user can search for users from the friends screen and add them:  
