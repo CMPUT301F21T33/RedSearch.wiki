@@ -24,4 +24,5 @@ The user can click on the view all button to view all their habits and their pas
 The user can add habits from the view all habits screen:  
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/add_habit.png)
 
-
+The user can view a specific habit from the view all habits screen:  
+![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/view_habit.png)
