@@ -80,3 +80,5 @@ Figure 13
 The user can view their account details from the home screen:  
 ![](https://github.com/CMPUT301F21T33/RedSearch/blob/main/Project%20Plan/MockUp_screenshots/profile.png)
 Figure 14
+
+Clicking the switch account button will bring the user to the log in page (Figure 1).
