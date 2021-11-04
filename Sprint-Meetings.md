@@ -19,6 +19,7 @@ Sprint Meetings:
 Work that was completed:
 * Emily created the Habit activity and started working on the Habit class
 * Lauren started on the UI for the HabitView and the HabitListView Activity
+
 Work that was assigned:
 * Emily and Matt assigned User Profiles as they are higher risk and essential for the base functioning of the program 
 * Lauren assigned to the UI this ensures that the app looks close to the storyboard for the demo, an important aspect for the project Part 3
@@ -28,11 +29,13 @@ Work that was assigned:
 * Went over goals and objectives needed for project Part 3 submission
 * Updates of each assigned job's progress
 * Discussed feedback from project Part 2
+
 Update on work:
 * Justin has Firebase almost completely ready for use in other classes
 * User Profiles are near completion
 * Lauren's UI has made a large amount of progress
 * Habit and Habit Events are almost fully implemented and tested (with unit test cases)
+
 To do:
 * Finish assigned jobs
 * Merge branches
