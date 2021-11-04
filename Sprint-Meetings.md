@@ -22,4 +22,21 @@ Work that was completed:
 Work that was assigned:
 * Emily and Matt assigned User Profiles as they are higher risk and essential for the base functioning of the program 
 * Lauren assigned to the UI this ensures that the app looks close to the storyboard for the demo, an important aspect for the project Part 3
+* Justin assigned to implementing Firebase and creating a set of classes, so that Firebase works, can store data, and is easily accessible by other parts of the app code
+* Sam and Balreet assigned Habits and Habit Event classes as they are the main focus of the project and crucial to complete for project Part 3
 # Wednesday, November 3
+* Went over goals and objectives needed for project Part 3 submission
+* Updates of each assigned job's progress
+* Discussed feedback from project Part 2
+Update on work:
+* Justin has Firebase almost completely ready for use in other classes
+* User Profiles are near completion
+* Lauren's UI has made a large amount of progress
+* Habit and Habit Events are almost fully implemented and tested (with unit test cases)
+To do:
+* Finish assigned jobs
+* Merge branches
+* Run merged code - debug if necessary
+* Address feedback from Project Part 2
+* Work on OOP design - CRC cards, UML Class Diagram
+* Have a JavaDoc for code
