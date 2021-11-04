@@ -12,5 +12,14 @@ Sprint Meetings:
 * User Interface is in the work still need to figure out how to move them onto the wiki on Git
 # Wednesday, October 20
 * Met after Project Part 2 was completed 
+* We all had a lot of midterms coming up so not really any work was assigned this sprint
+* What was assigned was that Justin was going to read up on Firebase
+* Balreet created an empty app template that was going to be our app
 # Wednesday, October 27
+Work that was completed:
+* Emily created the Habit activity and started working on the Habit class
+* Lauren started on the UI for the HabitView and the HabitListView Activity
+Work that was assigned:
+* Emily and Matt assigned User Profiles as they are higher risk and essential for the base functioning of the program 
+* Lauren assigned to the UI this ensures that the app looks close to the storyboard for the demo, an important aspect for the project Part 3
 # Wednesday, November 3
