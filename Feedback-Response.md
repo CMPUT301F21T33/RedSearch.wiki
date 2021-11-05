@@ -14,3 +14,9 @@ _Great Work guys on the UI, making sure we implement it similarly in the project
 Tools: Continue this effective use of Github
 
 _Great work everyone we will keep up our use of github_
+
+# Feedback Addressed
+
+OOP analysis: We addressed issues with the CRC cards by renaming the classes. We decided not to change the user and profile cards as we all agreed that the user card referred to the user as an individual logging into the account, whereas profile is the user's profile that contains a large portion of the application. 
+
+Backlog: We have updated the backlog and are trying to pay more attention to addressing the user stories in the commit messages.
