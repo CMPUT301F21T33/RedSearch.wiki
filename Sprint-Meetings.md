@@ -22,10 +22,11 @@ Work that was completed:
 * Lauren started on the UI for the HabitView and the HabitListView Activity
 
 Work that was assigned:
-* Emily and Matt assigned User Profiles as they are higher risk and essential for the base functioning of the program 
-* Lauren assigned to the UI this ensures that the app looks close to the storyboard for the demo, an important aspect for the project Part 3
+* Emily and Matt assigned User Profiles (US 03.01.01) as they are higher risk and essential for the base functioning of the program 
+* Lauren assigned to the UI (US 1.01.03, US 02.05.01, etc.) this ensures that the app looks close to the storyboard for the demo, an important aspect for the project Part 3
 * Justin assigned to implementing Firebase and creating a set of classes, so that Firebase works, can store data, and is easily accessible by other parts of the app code
-* Sam and Balreet assigned Habits and Habit Event classes as they are the main focus of the project and crucial to complete for project Part 3
+* Sam and Balreet assigned Habits and Habit Event classes (US 01.01.01 to US 02.06.01) as they are the main focus of the project and crucial to complete for project Part 3 
+* US 04 and US 05 are to be addressed for the final project.
 # Wednesday, November 3
 * Went over goals and objectives needed for project Part 3 submission
 * Updates of each assigned job's progress
@@ -34,8 +35,8 @@ Work that was assigned:
 Update on work:
 * Justin has Firebase almost completely ready for use in other classes
 * User Profiles are near completion
-* Lauren's UI has made a large amount of progress
-* Habit and Habit Events are almost fully implemented and tested (with unit test cases)
+* Lauren's UI has made a large amount of progress (US 1.01.03, US 02.05.01, etc.)
+* Habit and Habit Events Classes are almost fully implemented and tested (with unit test cases) (US 01.01.01 to US 02.06.01)
 
 To do:
 * Finish assigned jobs
@@ -46,5 +47,5 @@ To do:
 * Have a JavaDoc for code
 
 # Friday, November 5
-* Talked about implementing user interface as much as possible
+* Talked about implementing user interface with created code classes as much as possible (US 1.01.03, US 02.05.01, etc.)
 * We decided to split up the issues between code and user interface to get a better idea of what is completed
