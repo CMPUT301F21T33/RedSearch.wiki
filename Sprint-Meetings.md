@@ -7,7 +7,7 @@ Sprint Meetings:
 * Matt, Justin, Sam: CRC Cards
 * Balreet: Floater, assisted with everything overall, helping where needed
 
-* Updates:
+Updates:
 * The CRC cards have been started, some of them are complete, some of them are in the works
 * Product Backlog has been started, still need to create the issues on the project, the wiki has been worked on
 * User Interface is in the work still need to figure out how to move them onto the wiki on Git
