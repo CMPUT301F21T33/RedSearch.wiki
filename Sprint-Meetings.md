@@ -6,6 +6,7 @@ Sprint Meetings:
 * Lauren: User Interface
 * Matt, Justin, Sam: CRC Cards
 * Balreet: Floater, assisted with everything overall, helping where needed
+
 * Updates:
 * The CRC cards have been started, some of them are complete, some of them are in the works
 * Product Backlog has been started, still need to create the issues on the project, the wiki has been worked on
@@ -43,3 +44,7 @@ To do:
 * Address feedback from Project Part 2
 * Work on OOP design - CRC cards, UML Class Diagram
 * Have a JavaDoc for code
+
+# Friday, November 5
+* Talked about implementing user interface as much as possible
+* We decided to split up the issues between code and user interface to get a better idea of what is completed
