@@ -5,4 +5,8 @@ OOP analysis: Need to use proper names, because they are classes. Geolocation an
 
 UI: Nice presentation on GitHub
 
+_Great Work guys on the UI, making sure we implement it similarly in the project!_
+
 Tools: Continue this effective use of Github
+
+_Great work everyone we will keep up our use of github_
