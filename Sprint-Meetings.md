@@ -49,3 +49,9 @@ To do:
 # Friday, November 5
 * Talked about implementing user interface with created code classes as much as possible (US 1.01.03, US 02.05.01, etc.)
 * We decided to split up the issues between code and user interface to get a better idea of what is completed
+
+# Thursday, November 11
+* Updates on the database collection
+* Splitting up the work for the last chunk of the project
+* Talking about getting the U.S.3 to make this work as this is more important
+* Getting starting on the geolocation and image processing for habit events as these are hish risk story points
