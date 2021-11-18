@@ -54,4 +54,19 @@ To do:
 * Updates on the database collection
 * Splitting up the work for the last chunk of the project
 * Talking about getting the U.S.3 to make this work as this is more important
-* Getting starting on the geolocation and image processing for habit events as these are hish risk story points
+* Getting starting on the geolocation and image processing for habit events as these are high-risk story points
+
+# Wednesday, November 17
+* Met briefly before our meeting at 8 PM to discuss the plan for your demo to Sakib
+* Discussed the project User Story Points that have been worked on in the past week
+* Make the plan, if the plan does not work change the plan but ensure to meet the base user story points
+* Demoed the running of the app
+* Demoed the interior code base of the java classes 
+* Demoed the test cases and the XML design files
+* Potential for encryption of the password to give the extra sparkle to this project -- not required according to the TA
+* Caught up on work that was done over the break
+* Geolocation and database were improved over the break
+* Another meeting on Saturday to finalize the database 
+* TA advice on habit events, that there will be a penalty for not doing the habit event on the assigned date
+* Start thinking about the presentation 5-6 minutes 
+* Likely present on December 1 during our lab time
