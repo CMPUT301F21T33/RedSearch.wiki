@@ -70,3 +70,15 @@ To do:
 * TA advice on habit events, that there will be a penalty for not doing the habit event on the assigned date
 * Start thinking about the presentation 5-6 minutes 
 * Likely present on December 1 during our lab time
+
+# Saturday, November 28
+* Met to discuss final steps that need to be done before submission on Monday
+* Justin gave a demo for the database class so others may use it to have access to firebase
+* Discussed the database retrieval and how it will work with habit events that are integrated in the habits class
+* Discussed the current state of geolocation and integrating it with habit events
+* Discussed tasks that are left to be completed. Emily will make a to do list in discord based off the project part 4 rubric
+* Discussed the current state of followers and following activities and how follow requests will be structured
+* Discussed getting UI testing done
+* Everyone will be available tomorrow working on the project for Monday submission
+
+* Note: GitHub was down more most part of the day yesterday, making it difficult to sync work.
