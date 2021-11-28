@@ -82,4 +82,4 @@ To do:
 * Discussed getting UI testing done
 * Everyone will be available tomorrow working on the project for Monday submission
 
-Note: GitHub was down more most part of the day yesterday, making it difficult to sync work.
+Note: GitHub was down for most part of the day yesterday, making it difficult to sync work.
