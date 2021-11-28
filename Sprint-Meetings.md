@@ -11,6 +11,7 @@ Updates:
 * The CRC cards have been started, some of them are complete, some of them are in the works
 * Product Backlog has been started, still need to create the issues on the project, the wiki has been worked on
 * User Interface is in the work still need to figure out how to move them onto the wiki on Git
+
 # Wednesday, October 20
 * Met after Project Part 2 was completed 
 * We all had a lot of midterms coming up so not really any work was assigned this sprint
@@ -81,4 +82,4 @@ To do:
 * Discussed getting UI testing done
 * Everyone will be available tomorrow working on the project for Monday submission
 
-* Note: GitHub was down more most part of the day yesterday, making it difficult to sync work.
+Note: GitHub was down more most part of the day yesterday, making it difficult to sync work.
