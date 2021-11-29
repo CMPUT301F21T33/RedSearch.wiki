@@ -16,7 +16,7 @@ Lauren Herman: lherman
 Understand the minimalist look of the RedSearch application by visiting our [UI mockup page](https://github.com/CMPUT301F21T33/RedSearch/wiki/UI-MockUp)
 
 # CRC Cards
-The initial CRC cards used at the beginning of development can be found ![https://github.com/CMPUT301F21T33/RedSearch/wiki/CRC-cards#crc-cards](here).
+The initial CRC cards used at the beginning of development can be found ![https://github.com/CMPUT301F21T33/RedSearch/wiki/CRC-cards](here).
 
 # UML Class Diagram
 The UML class diagram depicting the classes and relationships between classes for the application can be viewed [here](https://github.com/CMPUT301F21T33/RedSearch/wiki/UML-Class-Diagram)
