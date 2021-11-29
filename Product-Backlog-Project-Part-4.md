@@ -8,7 +8,7 @@ Update to the product backlog: The final state of certain functionalities has be
 
 ### US 01.01.01 Risk: Low As a doer, I want to add a habit, giving it a brief title, reason, and date to start, whether it is private or public.
 
-Implemented in the form of a dialog fragment to add the details of the habit An add button within the app to add a new habit -- Completed and functioning
+Implemented in the form of a dialog fragment to add the details of the habit An add button within the app to add a new habit 
 
 ### US 01.02.01 Risk: Low As a doer, I want a habit to have a plan for what days of the week it should regularly occur.
 
