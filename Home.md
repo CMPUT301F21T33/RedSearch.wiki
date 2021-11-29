@@ -13,6 +13,8 @@ Samantha O'Keefe: srokeefe \
 Lauren Herman: lherman \
 Matthew Sasakamoose: sasakamo
 
+Relative contributions of each team member can be found on the [readme](https://github.com/CMPUT301F21T33/RedSearch/blob/main/README.md) in the code for this project.
+
 # NOTE
 The class DataBaseAccess can sometimes have failures caused if interent connection is lost or unstable upon attempting reads/writes to the database if this sort of issue occurs please reboot the application and confirm the reliabality of the current devices internet connection. If an issue still persists check the status of the firebase staus dashboard to see if the firebase itself has crashed. The running of the database also may depend on the device that android studio runs on. We have noticed issues with running the application of Mac computers.
 
