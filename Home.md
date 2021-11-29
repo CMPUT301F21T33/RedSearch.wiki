@@ -35,5 +35,5 @@ The revised product backlog for project part 3 can be viewed [here](https://gith
 The final product backlog for project part 4 can be viewed [here](https://github.com/CMPUT301F21T33/RedSearch/wiki/Product-Backlog-Project-Part-4)
 
 # Sprint Meetings
-All sprint meetings and there corresponding notes can be found [here](https://github.com/CMPUT301F21T33/RedSearch/wiki/Sprint-Meetings)
+All sprint meetings and corresponding notes can be found [here](https://github.com/CMPUT301F21T33/RedSearch/wiki/Sprint-Meetings)
 
