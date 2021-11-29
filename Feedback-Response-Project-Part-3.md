@@ -17,12 +17,19 @@ Test Case: Good unit tests, comprehensive testing suite. Should have some UI tes
 _We have been working to add UI testing to the project using espresso. Our main focus has been to ensure that the app travels from one activity to the next as intended._ 
 
 Object-Oriented Design: Cons:
+
 1)Both user and HabitList contain ArrayList of type Habit (redundant).
+
 2)Habit contains HabitEventList. Your association represents a reverse whole-part relationship. Shouldn't the multiplicity be 1 to 1 instead of 1 to 0..*. Why do you need more than 1 ArrayList?
+
 3)Some activities are disconnected. Is there a reason for that?
+
 4)Maybe rename the MyHabitList to HabitListAdapter so that it is consistent.
+
 Pros:
+
 1)Clean and clear design.
+
 2)Mostly correct associations and multiplicities.
 
 _We have updated the UML class diagram to reflect the suggested changes, and have ensured there are no disconnected activities. At the time of project part 3, some activities were created but not in use yet, hence the disjoint._
