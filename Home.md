@@ -3,7 +3,6 @@ Welcome to the RedSearch wiki!
 RedSearch is a habit tracking app created on the request of our CMPUT 301 clients. This habit tracking app allows individuals to be part of a habit tracking social media platform, where users are encouraged to keep track of their habits and reach their goals. Currently, the app allows for users to sign up, add Habits and Habit events (instances where you have completed the habit!) and allows for following your friends! 
 Our attractive UI, pulls upon a simplistic view to allow for the focus of the app to be on your habits rather than a fancy user interface as the end goal of this app is for the user to meet their habits!
 
-For more information about specific parts of the app, feel free to navigate through the wiki pages.
 
 App Creators:
 
@@ -13,4 +12,27 @@ Balreet Grewal: balreet \
 Samantha O'Keefe: srokeefe \
 Lauren Herman: lherman
 
+# UI Mockup
+Understand the minimalist look of the RedSearch application by visiting our [UI mockup page](https://github.com/CMPUT301F21T33/RedSearch/wiki/UI-MockUp)
+
+# CRC Cards
+The initial CRC cards used at the beginning of development can be found ![https://github.com/CMPUT301F21T33/RedSearch/wiki/CRC-cards#crc-cards](here).
+
+# UML Class Diagram
+The UML class diagram depicting the classes and relationships between classes for the application can be viewed [here](https://github.com/CMPUT301F21T33/RedSearch/wiki/UML-Class-Diagram)
+
+# Feedback Response
+Project part two feedback response can be viewed [here](https://github.com/CMPUT301F21T33/RedSearch/wiki/Feedback-Response)
+
+Project part three feedback response can be viewed ------
+
+# Product Backlog
+The initial product backlog can be viewed [here](https://github.com/CMPUT301F21T33/RedSearch/wiki/Product-Backlog)
+
+The revised product backlog for project part 3 can be viewed [here](https://github.com/CMPUT301F21T33/RedSearch/wiki/Product-Backlog-Project-Part-3)
+
+The final product backlog for project part 4 can be viewed --------
+
+# Sprint Meetings
+All sprint meetings and there corresponding notes can be found [here](https://github.com/CMPUT301F21T33/RedSearch/wiki/Sprint-Meetings)
 
