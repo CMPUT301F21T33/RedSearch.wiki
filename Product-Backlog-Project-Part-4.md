@@ -46,7 +46,7 @@ For now reordering consists of the user having the option to reorder the list al
 
 For each habit on the list, the visual indicator is in the form of a button on the side that changes colour to green, yellow, or red based on the number of times the habit has been completed compared to the number of times that habit should have been. 
 
-## **Size: 6 Points This risk level was determined by the high number of points and the relative difficulty of the points within, but this functionality is essential for a working app**
+## ** Size: 6 Points This risk level was determined by the high number of points and the relative difficulty of the points within, but this functionality is essential for a working app **
 
 ### US 02.01.01 Risk: Low As a doer, I want to denote a habit event when I have done a habit as planned.
 
@@ -72,11 +72,11 @@ The user is able to click on a given habit event and see the details for that ev
 
 The view/edit section is when the user views the details of the habit event they will be able to edit them. There will be labeled sections of the textboxes The information already entered into the habit event will be in place. Currently, the app does not allow for a habit event to be edited as if a habit event has occurred in the past the user should be able to change an event that has already occurred.
 
-## US 02.06.01 Risk: Low As a doer, I want to delete a habit event of mine.
+### US 02.06.01 Risk: Low As a doer, I want to delete a habit event of mine.
 
 When a habit event is clicked on there will be an option to view/edit the habit and to delete the habit Profile. Currently, the app does not allow for a habit event to be deleted as if a habit event has occurred there should be no reason to delete the past event from records. 
 
-## **Size: 1 Point, Risk Level: Low This risk is low, as there is only one point and it will be minimal coding to create this**
+## ** Size: 1 Point, Risk Level: Low This risk is low, as there is only one point and it will be minimal coding to create this **
 
 ### US 03.01.01 As a doer, I want to be uniquely identifiable in the system.
 
@@ -96,7 +96,7 @@ An ability to be notified that another user has asked to follow you. An ability 
 
 A user can view the habits of their friends by entering another activity and viewing their public habits.
 
-## **Geolocation and Maps Size: 1 Points, Risk Level: Medium**
+## ** Geolocation and Maps Size: 1 Points, Risk Level: Medium **
 
 ### US 05.01.01 As a doer, I want a habit event to have an optional location to record where it happened.
 
