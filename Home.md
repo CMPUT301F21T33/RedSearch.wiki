@@ -24,7 +24,7 @@ The UML class diagram depicting the classes and relationships between classes fo
 # Feedback Response
 Project part two feedback response can be viewed [here](https://github.com/CMPUT301F21T33/RedSearch/wiki/Feedback-Response)
 
-Project part three feedback response can be viewed ------
+Project part three feedback response can be viewed [here](https://github.com/CMPUT301F21T33/RedSearch/wiki/Feedback-Response-Project-Part-3)
 
 # Product Backlog
 The initial product backlog can be viewed [here](https://github.com/CMPUT301F21T33/RedSearch/wiki/Product-Backlog)
