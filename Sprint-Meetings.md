@@ -72,7 +72,7 @@ To do:
 * Start thinking about the presentation 5-6 minutes 
 * Likely present on December 1 during our lab time
 
-# Saturday, November 28
+# Saturday, November 27
 * Met to discuss final steps that need to be done before submission on Monday
 * Justin gave a demo for the database class so others may use it to have access to firebase
 * Discussed the database retrieval and how it will work with habit events that are integrated in the habits class
@@ -83,3 +83,12 @@ To do:
 * Everyone will be available tomorrow working on the project for Monday submission
 
 Note: GitHub was down for most part of the day yesterday, making it difficult to sync work.
+
+# Monday, November 29
+* Met to discuss the final state of the app
+* Some functionality for habit events could not be fully implemented. We also think that editing/deleting them does not make sense in the perspective of what a habit event should stand for in our opinion. 
+* Talked about updating logs/ diagrams to handle any last minute bugs
+* Talked about presenting the app
+* Started working on the presentation
+
+Note: Sometimes when running the app, the database does not connect. A simple solution to this problem is to run the app again and check internet connections. 
