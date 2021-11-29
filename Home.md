@@ -10,7 +10,8 @@ Emily Vandermeer: evanderm \
 Justin MacKenzie: jamacken \
 Balreet Grewal: balreet \
 Samantha O'Keefe: srokeefe \
-Lauren Herman: lherman
+Lauren Herman: lherman \
+Matthew Sasakamoose: sasakamo
 
 # UI Mockup
 Understand the minimalist look of the RedSearch application by visiting our [UI mockup page](https://github.com/CMPUT301F21T33/RedSearch/wiki/UI-MockUp)
