@@ -1,4 +1,4 @@
-#Feedback Given
+# Feedback Given
 
 CodeBase: Missing useful comments in the code. Code is readable. I was able to sign in without a password and username, no signup page. I can not create new habits or events to see the connectivity to the server. Also unable to delete or edit default habits. Less than half requirements are partially done, with poor or no connectivity to the server.
 
@@ -50,3 +50,11 @@ _We have updated the wiki according to the suggestions. Including adding links t
 Relative Quality: Above Average
 
 _Amazing job team! Let's aim to be above average with our final project submission as well!_
+
+# Feedback Addressed
+
+OOP Design: We have made the necessary edits to our UML class diagram. We have removed many dangling classes. Initially, the reason we had those dangling classes was because we had the classes created, but had no information in them. Hence, there was no classes to link to and from. This should no longer be an issue. 
+
+CodeBase: We have been working on the codebase to create a functional app. The reason this was not the case earlier is that we were initially unaware we needed a fully functional app for project part 3. Hence, we had individual sections of code tested and running, but nothing was connected make the app functionality seem to be lacking.
+
+TestCase: We have added UI testing functionality for moving between activities. We did not initially have this for project part 3 because we were not aware it was a requirement for the project part 3. 
